@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+next-env.d.ts
+
+# Environment variables
+.env*
+!.env.example
+
+# Local databases
+*.db
+*.db-journal
+
+# Build output
+out/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Backup files
+*.backup.*
+*.backup
